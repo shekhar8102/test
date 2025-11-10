@@ -1,3 +1,2 @@
-dhanhq
 requests
 python-dotenv
